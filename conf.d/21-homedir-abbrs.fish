@@ -16,7 +16,7 @@ if status is-interactive # Commands to run in interactive sessions can go here
     if type -q xdg-user-dir
         for dir in DOCUMENTS VIDEOS DOWNLOAD PICTURES MUSIC PUBLICSHARE PROJECTS DESKTOP TEMPLATES
             set -l abbr_name (string lower "$dir" | string sub -e 3)-d
-            abbr --add --position=anywhere $abbr_name (xdg-user-dir $dir)
+            abbr --add --position=anywhere --set-cursor $abbr_name (xdg-user-dir $dir)/%
         end
     end
 end
