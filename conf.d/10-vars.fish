@@ -30,4 +30,8 @@ if status is-interactive
     end
 
     set -g fish_greeting
+
+    if type -q fzf
+        set -gx FZF_DEFAULT_OPTS '--height 40% --color=16'
+    end
 end
