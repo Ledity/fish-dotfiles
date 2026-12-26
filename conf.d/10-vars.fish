@@ -1,3 +1,7 @@
+if test -d $HOME/.local/bin
+    fish_add_path --path $HOME/.local/bin
+end
+
 if status is-interactive
     # if type nvim &>/dev/null
     #     set -x MANPAGER nvim +Man!
@@ -23,10 +27,6 @@ if status is-interactive
         set -gx EDITOR hx
     else if type -q nvim
         set -gx EDITOR nvim
-    end
-
-    if test -d $HOME/.local/bin
-        fish_add_path --path $HOME/.local/bin
     end
 
     set -g fish_greeting
